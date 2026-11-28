@@ -61,7 +61,8 @@ Actualizado: 2026-11-27 · Versión 1.0.0
 ### Verificación
 
 - [x] `npm test`: 36/36 pruebas correctas.
-- [x] `node --check` sobre app, vistas, scripts y service worker.
+- [x] `node --check` sobre app, servicios críticos y service worker; imports de
+      los 43 módulos validados.
 - [x] Humo en Chrome headless: catálogos, alta con foto, edición, estado,
       búsqueda y panel sin errores de consola.
 - [x] Capturas a 1280 px y 390 px; ajuste de pestañas en móvil.
