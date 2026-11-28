@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Prueba Funcional · Hallazgos de infraestructura</title>
+    <meta
+      name="description"
+      content="Registro operacional de hallazgos de infraestructura. Funciona sin conexión y guarda los datos y las fotografías solo en este dispositivo."
+    />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Prueba Funcional" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./assets/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./assets/css/app.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="app-header">
+      <div class="app-header__inner">
+        <a class="brand" href="#/panel" aria-label="Ir al panel">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z" />
+              <path d="M12 9v4" />
+              <path d="M12 17h.01" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <strong>Prueba Funcional</strong>
+            <small>Hallazgos de infraestructura</small>
+          </span>
+        </a>
+        <div class="header-actions">
+          <button id="install-button" class="icon-button" type="button" title="Instalar la aplicación" hidden>
+            <span class="sr-only">Instalar la aplicación</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="20" rx="2" />
+              <path d="M12 18h.01" />
+            </svg>
+          </button>
+          <button id="theme-button" class="icon-button" type="button" title="Cambiar tema claro u oscuro">
+            <span class="sr-only">Cambiar tema</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav class="tabs" aria-label="Secciones de la aplicación">
+        <a class="tab" data-route="panel" href="#/panel">Panel</a>
+        <a class="tab" data-route="hallazgos" href="#/hallazgos">Hallazgos</a>
+        <a class="tab" data-route="catalogos" href="#/catalogos">Catálogos</a>
+        <a class="tab" data-route="respaldo" href="#/respaldo">Respaldo</a>
+        <a class="tab" data-route="ayuda" href="#/ayuda">Ayuda</a>
+      </nav>
+      <div id="offline-banner" class="offline-banner" hidden>
+        Sin conexión. Puedes seguir registrando hallazgos: todo se guarda en este dispositivo.
+      </div>
+    </header>
+
+    <main id="contenido" class="container" tabindex="-1">
+      <div id="app" class="app-loading" aria-busy="true">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Cargando datos locales…</p>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <p>
+        <strong>Prueba Funcional</strong> · Los datos y las fotografías quedan solo en este navegador.
+        Exporta un respaldo con frecuencia.
+      </p>
+      <p class="app-footer__meta">Versión <span id="app-version">1.0.0</span> · Sin servidor · Sin cuentas</p>
+    </footer>
+
+    <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="false"></div>
+    <div id="modal-root"></div>
+
+    <noscript>
+      <div class="noscript">
+        Esta aplicación necesita JavaScript habilitado para guardar los hallazgos en el dispositivo.
+      </div>
+    </noscript>
+
+    <script type="module" src="./src/ui/app.js"></script>
+  </body>
+</html>

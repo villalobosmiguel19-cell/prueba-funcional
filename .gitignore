@@ -1,0 +1,19 @@
+# Dependencias de desarrollo (nunca se publican en GitHub Pages)
+node_modules/
+package-lock.json.bak
+
+# Artefactos de despliegue y pruebas locales
+_site/
+.playwright/
+*.log
+
+# Respaldos y archivos con datos reales: nunca se versionan
+respaldos/
+*.json.respaldo
+respaldo-*.json
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
