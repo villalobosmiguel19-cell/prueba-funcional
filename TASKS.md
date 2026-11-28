@@ -49,6 +49,9 @@ Actualizado: 2026-11-27 · Versión 1.0.0
 - [x] Servidor local con MIME, no-cache y direcciones de red.
 - [x] `.nojekyll` y workflow de GitHub Pages con pruebas.
 - [x] `.gitignore` para dependencias y respaldos.
+- [x] Repositorio público `villalobosmiguel19-cell/prueba-funcional` con Pages
+      activo en modo *GitHub Actions* y sitio en
+      https://villalobosmiguel19-cell.github.io/prueba-funcional/.
 
 ### Documentación
 
@@ -62,6 +65,10 @@ Actualizado: 2026-11-27 · Versión 1.0.0
 - [x] Humo en Chrome headless: catálogos, alta con foto, edición, estado,
       búsqueda y panel sin errores de consola.
 - [x] Capturas a 1280 px y 390 px; ajuste de pestañas en móvil.
+- [x] Workflow de Pages: jobs de pruebas y despliegue en `success`.
+- [x] Flujo E2E completo repetido contra la URL pública, sin excepciones.
+- [x] Recursos publicados con HTTP 200 y MIME correcto (HTML, manifest, service
+      worker, icono PNG y CSS).
 
 ## Pendiente de verificación manual
 
@@ -91,6 +98,5 @@ Actualizado: 2026-11-27 · Versión 1.0.0
 
 ## Fuera de alcance en esta entrega
 
-- Publicación remota o creación de repositorio en GitHub (sin `gh` disponible en
-  el equipo; pasos manuales documentados en README).
 - Cambios en la aplicación existente fuera de `prueba-funcional`.
+- Publicación en otros hosts o dominios personalizados.

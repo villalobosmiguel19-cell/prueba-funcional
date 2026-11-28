@@ -164,3 +164,7 @@ estático; alternativa documentada con rama principal y `.nojekyll`.
 
 **Consecuencias:** cada push a `main` valida pruebas y publica. El repositorio debe
 contener esta carpeta como raíz; publicar la carpeta padre rompería las rutas.
+
+**Estado:** aplicado en `villalobosmiguel19-cell/prueba-funcional` (público),
+Pages en modo *GitHub Actions*; sitio en
+https://villalobosmiguel19-cell.github.io/prueba-funcional/.

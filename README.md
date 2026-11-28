@@ -4,8 +4,9 @@ PWA estática en español para registrar hallazgos de infraestructura en terreno
 Funciona sin backend, sin cuentas y sin conexión: los datos y las fotografías se
 guardan únicamente en el navegador del dispositivo (IndexedDB).
 
-> Estado: versión funcional `1.0.0`, probada en Chrome/Edge de escritorio y con
-> diseño móvil primero. Pensada para publicarse como sitio estático en GitHub Pages.
+> Estado: versión `1.0.0`, publicada en
+> **https://villalobosmiguel19-cell.github.io/prueba-funcional/** y probada en
+> Chrome/Edge de escritorio y con diseño móvil primero.
 
 ## Funcionalidades
 
@@ -139,6 +140,11 @@ eliminar la información.
   (correo, nube corporativa o equipo de escritorio).
 
 ## Publicar en GitHub Pages
+
+**Estado actual:** publicado en
+**https://villalobosmiguel19-cell.github.io/prueba-funcional/** desde el
+repositorio [villalobosmiguel19-cell/prueba-funcional](https://github.com/villalobosmiguel19-cell/prueba-funcional),
+con Pages configurado en modo *GitHub Actions*.
 
 El proyecto usa rutas relativas (`./assets/...`, `./src/...`) para funcionar
 tanto en la raíz de un dominio como en un subdirectorio

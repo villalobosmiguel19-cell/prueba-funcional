@@ -44,6 +44,17 @@ Con `npm run serve` y Chrome headless vía DevTools Protocol se verificó:
 
 Además se confirmó que no hay errores de consola ni peticiones externas.
 
+### Verificación sobre el sitio publicado (2026-11-27)
+
+- URL: https://villalobosmiguel19-cell.github.io/prueba-funcional/
+- Workflow `Publicar PWA en GitHub Pages`: job de pruebas y job de despliegue en
+  `success`.
+- `index.html`, `manifest.webmanifest`, `service-worker.js`, icono 192 y CSS
+  responden **HTTP 200** con el MIME correcto.
+- El flujo E2E completo (catálogos, alta con foto, edición, estado, búsqueda y
+  panel) se repitió contra la URL pública, con IndexedDB limpia y sin
+  excepciones de JavaScript.
+
 ## Checklist manual antes de publicar
 
 ### Instalación y offline

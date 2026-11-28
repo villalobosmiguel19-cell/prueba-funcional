@@ -36,6 +36,14 @@ Primera versión funcional completa, local y sin backend.
 - Documentación: README, ARCHITECTURE, DECISIONS, TESTING, ROADMAP, TASKS y este
   CHANGELOG.
 
+### Despliegue
+
+- Publicada en GitHub Pages:
+  https://villalobosmiguel19-cell.github.io/prueba-funcional/ (repositorio
+  público, Pages en modo *GitHub Actions*).
+- Workflow de CI/CD validado: pruebas y despliegue en `success`; flujo E2E
+  completo repetido contra la URL pública y recursos con HTTP 200.
+
 ### Corregido durante el desarrollo
 
 - Validación de fechas de filtro como fechas de calendario reales.
